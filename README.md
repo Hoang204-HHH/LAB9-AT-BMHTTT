@@ -7,3 +7,8 @@ Các quy tắc cô lập hai phân đoạn `DNSLAB` và `ATTACKNET`, chặn truy
 CSV là bảng tham chiếu. Trong pfSense, đối chiếu giao diện và subnet với mô hình đang dùng, sau đó kiểm tra trạng thái chặn và nhật ký ở **Status → System Logs → Firewall**.
 
 Bản đăng này chỉ gồm cấu hình phòng thủ. Gói thực hành gốc có thêm các thành phần mô phỏng tấn công DNS.
+
+## Báo cáo và minh chứng
+
+- [Báo cáo Word phần phòng thủ](Bao-cao-Lab09-Phong-thu.docx).
+- [Ảnh minh chứng cấu hình và nhật ký pfSense](Minh-chung/).

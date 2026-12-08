@@ -1,0 +1,7 @@
+Interface,Action,Source,Destination,Port,Purpose
+DNSLAB,Block+Log,10.9.0.0/24,10.6.0.0/24,Any,Protect LAB7/8 LAN
+DNSLAB,Block+Log,10.9.0.0/24,192.168.56.0/24,Any,Protect MGMT
+DNSLAB,Block+Log,10.9.0.0/24,Any,Any,Default isolation
+ATTACKNET,Block+Log,10.10.0.0/24,10.6.0.0/24,Any,Protect LAN
+ATTACKNET,Block+Log,10.10.0.0/24,192.168.56.0/24,Any,Protect MGMT
+ATTACKNET,Block+Log,10.10.0.0/24,Any,Any,No WAN / no unrelated DMZ
